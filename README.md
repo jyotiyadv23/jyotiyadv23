@@ -1,5 +1,5 @@
 <h1 align="center">✨ Hi, I'm Jyoti Yadav ✨</h1>
-<h3 align="center">💻 Web & App Developer | 🤖 ML Enthusiast | 🎓 B.Tech (CSE) - Bansal</h3>
+<h3 align="center">💻 Data Analytics & App Developer | 🤖 ML Enthusiast | 🎓 B.Tech (CSE) - Bansal</h3>
 
 ---
 
